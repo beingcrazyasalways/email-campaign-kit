@@ -1,0 +1,16 @@
+Welcome to Acme Demo Store
+
+Still thinking it over, Priya?
+
+It has been a while since you last visited Acme Demo Store. Here is a quick
+reminder of what is new, and a small nudge if it helps: 10% off your next demo order.
+
+Offer valid until 31 January 2027 (demo date). Terms on the landing page.
+Come back to Acme Demo Store: https://example.com/welcome
+
+---
+You are receiving this because you subscribed to Acme Demo Store updates.
+Unsubscribe: https://example.com/unsubscribe?u=demo1
+Manage preferences: https://example.com/preferences?u=demo1
+Acme Demo Store, Demo Address 1, Example City
+Demo template from email-campaign-kit — synthetic sample content.

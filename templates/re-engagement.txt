@@ -1,0 +1,16 @@
+{{subject}}
+
+Still thinking it over, {{first_name}}?
+
+It has been a while since you last visited {{brand_name}}. Here is a quick
+reminder of what is new, and a small nudge if it helps: {{offer_text}}.
+
+Offer valid until {{offer_expiry}}. Terms on the landing page.
+Come back to {{brand_name}}: {{cta_url}}
+
+---
+You are receiving this because you subscribed to {{brand_name}} updates.
+Unsubscribe: {{unsubscribe_url}}
+Manage preferences: {{preferences_url}}
+{{brand_name}}, {{postal_address}}
+Demo template from email-campaign-kit — synthetic sample content.
