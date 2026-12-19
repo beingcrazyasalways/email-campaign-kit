@@ -1,0 +1,16 @@
+Meet Demo Planner
+
+Meera, meet Demo Planner
+
+We built Demo Planner for people who asked for something simpler.
+A simple weekly planner that keeps tasks visible. It is available from 1 January 2027 (demo date).
+
+Price: INR 499 (demo price)
+See Demo Planner: https://example.com/products/demo-planner
+
+---
+You are receiving this because you subscribed to Acme Demo Store updates.
+Unsubscribe: https://example.com/unsubscribe?u=demo3
+Manage preferences: https://example.com/preferences?u=demo3
+Acme Demo Store, Demo Address 1, Example City
+Demo template from email-campaign-kit — synthetic sample content.

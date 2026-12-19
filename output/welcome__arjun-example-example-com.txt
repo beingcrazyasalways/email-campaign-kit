@@ -1,0 +1,15 @@
+Welcome to Acme Demo Store
+
+Hi Arjun, welcome to Acme Demo Store
+
+Thanks for joining. Here is what to expect: practical updates, product news
+and the occasional useful offer — no noise. Your account email is arjun.example@example.com.
+
+Explore Acme Demo Store: https://example.com/welcome
+
+---
+You are receiving this because you subscribed to Acme Demo Store updates.
+Unsubscribe: https://example.com/unsubscribe?u=demo2
+Manage preferences: https://example.com/preferences?u=demo2
+Acme Demo Store, Demo Address 1, Example City
+Demo template from email-campaign-kit — synthetic sample content.

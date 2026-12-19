@@ -1,0 +1,15 @@
+Meet Demo Planner
+
+Hi Meera, welcome to Acme Demo Store
+
+Thanks for joining. Here is what to expect: practical updates, product news
+and the occasional useful offer — no noise. Your account email is meera.example@example.com.
+
+Explore Acme Demo Store: https://example.com/products/demo-planner
+
+---
+You are receiving this because you subscribed to Acme Demo Store updates.
+Unsubscribe: https://example.com/unsubscribe?u=demo3
+Manage preferences: https://example.com/preferences?u=demo3
+Acme Demo Store, Demo Address 1, Example City
+Demo template from email-campaign-kit — synthetic sample content.
