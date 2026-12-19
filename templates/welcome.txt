@@ -1,0 +1,15 @@
+{{subject}}
+
+Hi {{first_name}}, welcome to {{brand_name}}
+
+Thanks for joining. Here is what to expect: practical updates, product news
+and the occasional useful offer — no noise. Your account email is {{email}}.
+
+Explore {{brand_name}}: {{cta_url}}
+
+---
+You are receiving this because you subscribed to {{brand_name}} updates.
+Unsubscribe: {{unsubscribe_url}}
+Manage preferences: {{preferences_url}}
+{{brand_name}}, {{postal_address}}
+Demo template from email-campaign-kit — synthetic sample content.

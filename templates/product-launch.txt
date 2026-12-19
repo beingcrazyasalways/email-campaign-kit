@@ -1,0 +1,16 @@
+{{subject}}
+
+{{first_name}}, meet {{product_name}}
+
+We built {{product_name}} for people who asked for something simpler.
+{{product_blurb}} It is available from {{launch_date}}.
+
+Price: {{product_price}}
+See {{product_name}}: {{cta_url}}
+
+---
+You are receiving this because you subscribed to {{brand_name}} updates.
+Unsubscribe: {{unsubscribe_url}}
+Manage preferences: {{preferences_url}}
+{{brand_name}}, {{postal_address}}
+Demo template from email-campaign-kit — synthetic sample content.
